@@ -13,3 +13,12 @@ From bepinex [docs](https://docs.bepinex.dev/articles/dev_guide/plugin_tutorial/
 Making a new plugin: `dotnet new bepinex5plugin -n ModNameHere -T net35 -U 5.5.4`
 
 `-T` is the target dotnet version. `-U` is the game's unity version.
+
+## Make a mod (draft)
+
+1. clone repo
+2. create new branch (example: SkipLauncherAndIntro)
+3. run `dotnet new bepinex5plugin -n ModNameHere -T net35 -U 5.5.4` with your mod name, usually the same as branch
+4. add `<Product>ModNameHere</Product>` right after `<AssemblyName>` in `ModNameHere.csproj`. 
+5. build your mod in `plugin.cs`.
+6. build mod with `dotnet build`.
